@@ -3,8 +3,18 @@
   "packageRules": [
     {
       "description": "Keep the reproduction stable",
-      "matchDatasources": ["docker"],
+      "matchDatasources": [
+        "docker"
+      ],
       "allowedVersions": "0.9.3"
+    },
+    {
+      "description": "The image does not declare its source repository. Update it first, so that its release notes are cached first",
+      "matchPackageNames": [
+        "ghcr.io/actions/gha-runner-scale-set-controller"
+      ],
+      "sourceUrl": "https://github.com/actions/actions-runner-controller",
+      "prPriority": 1
     }
   ]
 }
