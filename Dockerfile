@@ -1,1 +1,1 @@
-FROM ghcr.io/actions/gha-runner-scale-set-controller:0.9.1
+FROM ghcr.io/actions/gha-runner-scale-set-controller:0.9.3
