@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "packageRules": [
+    {
+      "description": "Keep the reproduction stable",
+      "matchDatasources": ["docker"],
+      "allowedVersions": "0.9.3"
+    }
+  ]
+}
